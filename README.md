@@ -74,7 +74,7 @@ Semantic regression testing for AI: it warns a team when its AI's answers stop m
 
 <img height="40" src="assets/btn-semantify-light.svg#gh-light-mode-only" alt="n8n, Make"><img height="40" src="assets/btn-semantify-dark.svg#gh-dark-mode-only" alt="n8n, Make">
 
-Also: [STEMise](https://github.com/ale-haber/stemise-edtech) · [PlanEJA](https://www.alessandrohaber.com.br/work/planeja) · [Revent](https://www.alessandrohaber.com.br/work/revent) · [TELLSCOPE](https://www.alessandrohaber.com.br/work/tellscope)
+Also: [STEMise](https://github.com/ale-haber/stemise-edtech) · [PlanEJA](https://www.alessandrohaber.com.br/work/planeja)
 
 <br>
 
