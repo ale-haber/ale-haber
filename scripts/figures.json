@@ -1,0 +1,15 @@
+{
+  "runs": 200,
+  "failure_probability": 1.0,
+  "shock_steps": [
+    120,
+    180
+  ],
+  "worst_low": 0.7431019012695274,
+  "median_low": 0.8494512814078323,
+  "stable_window": [
+    0.41,
+    2.04
+  ],
+  "sweep_points": 491
+}
